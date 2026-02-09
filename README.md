@@ -77,21 +77,5 @@ Use these credentials to test the different user flows:
 
 ## 📂 Project Structure
 
-lib/
-├── main.dart                      # Application Entry Point & Global App State Wrapper
-├── data/
-│   ├── cart_provider.dart         # State Management (Provider) for Shopping Cart
-│   └── mock_data.dart             # Mock Database (Products, Categories, Return Logic)
-├── models/
-│   ├── category.dart              # Data Model for Product Categories
-│   └── product.dart               # Data Model for Inventory Items
-├── screens/
-│   ├── customer_menu_screen.dart  # ROLE GATEWAY: Route selection (Shop vs. Return)
-│   ├── home_screen.dart           # BUYER: Marketplace Dashboard
-│   ├── product_list_screen.dart   # BUYER: Filtered Product Catalog
-│   ├── product_detail_screen.dart # BUYER: Single Product View
-│   ├── cart_screen.dart           # BUYER: Shopping Cart Management
-│   ├── checkout_screen.dart       # BUYER: Simulated Checkout Process
-│   └── return_portal.dart         # SELLER: Full Return Logic (Upload, Grading, History)
-└── widgets/
-└── product_card.dart          # Reusable UI Component for Product Grids
+ <img width="795" height="823" alt="Screenshot 2026-02-09 032449" src="https://github.com/user-attachments/assets/ea5eb193-e214-4523-b015-ebbf764f80d2" />
+
